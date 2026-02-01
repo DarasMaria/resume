@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maria's web portfolio</title>
+    <!-- FIRST STEP -->
+    <link rel="stylesheet" href="styles.css"/> 
+
+<!-- Font from google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fugaz+One&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+<!-- Install font aswesome from link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body id="top-of-page">
+    <div class="underlay">
+
+    </div>
+    <!-- Add header, main and footer tags -->
+    <header>
+        <!-- the href of / takes you back to homepage -->
+        <a href="/"> 
+            <h1>Maria Nicoletta Daras</h1>
+        </a>
+        <h4>Full stack software engineer and astronomer</h4>
+        <!-- <p>From galaxies to Git, I like understanding how complex systems behave.</p> -->
+        <p>Whether its novas, neurons or namespaces, I find pleasure in understanding complicated things.</p>
+
+        <nav>
+            <a class="project-archive-link" href="#about">
+                <p>
+                    About
+                </p>
+            </a>
+            <a class="project-archive-link" href="#experience">
+                <p>
+                    Experience
+                </p>
+            </a>
+            <a class="project-archive-link" href="#education">
+                <p>
+                    Education
+                </p>
+            </a>
+            <a class="project-archive-link" href="#projects">
+                <p>
+                    Projects
+                </p>
+            </a>
+        </nav>
+
+<!-- Social medias -->
+        <div class="social-link-container">
+            <a class="social-link" target="_blank" href="https://www.linkedin.com/in/maria-daras/">
+                <i class="fa-brands fa-linkedin"></i>
+            </a>
+            <a class="social-link" target="_blank" href="https://github.com/DarasMaria">
+                <i class="fa-brands fa-github"></i>
+            </a>
+        </div>
+
+    </header>
+
+    <main>
+        <section id="about">
+            <div class="sticky-header">
+                <h2 class="lightText">About</h2>
+            </div>
+            <div class="about-content">
+                <p>I am a Greek/South African, multidisciplinary engineer and MSc Astronomy researcher with a strong foundation in electrical and information engineering, and professional experience as a full-stack software engineer in the financial sector. My work sits at the intersection of data, systems, and scientific discovery, ranging from building production-grade banking platforms and IoT systems to developing machine-learning pipelines for large-scale astronomical survey data.
+                </p>
+                <p>I am particularly motivated by complex problems that require both analytical depth and creative system design, whether that means modelling galaxy populations from radio–infrared data, designing AI-driven cybersecurity frameworks, or engineering non-invasive biomedical sensing systems. I thrive in environments where theory meets implementation, and where ideas must translate into reliable, real-world solutions.
+                </p>
+                <p>With a background that spans software engineering, applied mathematics, biomedical engineering, and astrophysics, I bring a systems-level way of thinking to every project I work on. I value clarity, adaptability, and collaboration, and I am driven by curiosity, from understanding how large technical systems behave at scale, to exploring how the universe itself is structured.
+                </p>
+                <p>
+                Outside of work, you can usually find me at the gym, indulging in a good fantasy read, or spending time with my
+                <span class="moose-hover">
+                    <span class="moose-word" aria-label="Moose">
+                    <span>M</span><span>o</span><span>o</span><span>s</span><span>e</span>
+                    </span>
+
+                    <span class="moose-tooltip">
+                    <img src="/public/images/moose.png" alt="Moose" />
+                    </span>
+                </span>.
+                </p>
+            </div>
+        </section>
+
+        <section id="experience">
+            <div class="sticky-header">
+                <h2 class="lightText">Experience</h2>
+            </div>
+            <div class="experience-content">
+                <!-- we want two columns inside the card so that each has its own section of info -->
+                <div class="experience-card">
+                    <p class="tenure">2023-Present</p>
+                    <div class="card-column">
+
+                        <a target="_blank" href="https://www.investec.com/en_za.html?medium=ppc&source=google&campaign=SA-GM-PHD-Brand_Exact-14020.977050.211-Tra-T-01.09.24-GA+Search&adgroup=Brand&keyword=investec%20bank&matchtype=b&gclsrc=aw.ds&gad_source=1&gad_campaignid=20667571326&gbraid=0AAAAADHXH9gQR6nx4Fdd_9vvwdjuIzGa9&gclid=Cj0KCQiAvtzLBhCPARIsALwhxdoUWChkFYZk_nNHU1jd5DuVPdDLXJO8jK-CdBhV62L7AwZiuMpQ_H8aArR7EALw_wcB" class="card-header-link">
+                            <h3 class="anchor-text card-header">Full Stack Developer ⋅ Investec Bank 
+                                <i class="fa-solid fa-arrow-right anchor-icon"></i>
+                            </h3>
+                        </a>
+
+                        <p>
+                            I am involved in developing backend processes in C#, Typescript and other software languages to create a Seamless banking system for Investec Mauritius clients. I utilize Azure DevOps (ADO)
+                            daily to host applications and carry through back-end processes into different environments, enhance team collaboration and adapt to clients’ needs. To ensure seamless backend flow and that no errors are deployed to production, I have streamlined integration, testing, and deployment with CI/CD pipelines in ADO. I am increasingly involved 
+                            in developing frontend user interfaces, mainly using Angular components, to create a user-friendly interface in order for the client to use the bank's services.  Efficiency is a priority, thus I ensure throughout my development process that the end-to-end solutions improve overall system efficiency, storage management and usability for the user. 
+                            This often involves creating new APIs in order to streamline and improve efficiency and response time of background processes.
+                        </p>
+
+                        <div class="tag-container">
+                            <div class="tag">
+                                <p>C#</p>
+                            </div>
+                            <div class="tag">
+                                <p>HTML</p>
+                            </div>
+                            <div class="tag">
+                                <p>Angular</p>
+                            </div>
+                            <div class="tag">
+                                <p>Azure Devops</p>
+                            </div>
+                            <div class="tag">
+                                <p>TypeScript</p>
+                            </div>
+                            <div class="tag">
+                                <p>API</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="experience-card">
+                    <p class="tenure">2021-2023</p>
+                    <div class="card-column">
+                        
+                        <a target="_blank" class="card-header-link">
+                            <h3 class="anchor-text card-header">Electrical Engineer ⋅ Galaxy Sustainable Solutions 
+                            </h3>
+                        </a>
+
+                        <p>
+                            I was involved in developing the Internet of Things (IoT) background for temperature loggers, which pose as an essential tool in monitoring the temperature of pharmaceutical
+                            products during lengthy transportation trips. To do this, I configured up SigFox and theThings.io for the temperature loggers in order to be able to access the temperature readings
+                            and location of the loggers, without the temperature loggers having a GPS system. To support my work with the loggers, I conducted research regarding Mean Kinetic Temperature (MKT) 
+                            and determined how magnitude of readings affect MK temperature. This research has been widely used for the continuous production and development for the loggers.
+                        </p>
+
+                        <div class="tag-container">
+                            <div class="tag">
+                                <p>IoT</p>
+                            </div>
+                            <div class="tag">
+                                <p>SigFox</p>
+                            </div>
+                            <div class="tag">
+                                <p>theThings</p>
+                            </div>
+                            <div class="tag">
+                                <p>Temperature Loggers</p>
+                            </div>
+                            <div class="tag">
+                                <p>Pharmaceuticals</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a target="_blank" class="project-archive-link" href="/public/Maria_Daras_CV_2025.pdf"><p>View Full Resume <span class="right-arrow">&rarr;</span>
+            </p></a>
+        </section>
+
+
+        <section id="education">
+            <div class="sticky-header">
+                <h2 class="lightText">Education</h2>
+            </div>
+            <div class="education-content">
+                <div class="education-card">
+                    <p class="tenure">2025-Present</p>
+                    <div class="card-column">
+                        <a target="_blank" class="card-header-link" href="https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Master%27s-&-doctoral-degrees/Qualifications/All-qualifications/Master-of-Science-in-Astronomy-(98973)">
+                            <h3 class="anchor-text card-header">MSc in Astronomy
+                                <i class="fa-solid fa-arrow-right anchor-icon"></i>
+                            </h3>
+                        </a>
+                        <p>University of South Africa, Johannesburg, South Africa </p>
+                    </div>
+                </div>
+                <div class="education-card">
+                    <p class="tenure">2023-2024</p>
+                    <div class="card-column">
+                        <a target="_blank" class="card-header-link" href="https://www.wits.ac.za/course-finder/undergraduate/ebe/information-engineering/">
+                            <h3 class="anchor-text card-header">Bachelor of Engineering Science in Electrical and Information Engineering (Honours)
+                                <i class="fa-solid fa-arrow-right anchor-icon"></i>
+                            </h3>
+                        </a>
+                        <p>University of the Witwatersrand, Johannesburg, South Africa</p>
+                    </div>
+                </div>
+                <div class="education-card">
+                    <p class="tenure">2020-2023</p>
+                    <div class="card-column">
+                        <a target="_blank" class="card-header-link" href="https://www.wits.ac.za/course-finder/undergraduate/ebe/information-engineering/">
+                            <h3 class="anchor-text card-header">Bachelor of Engineering Science in Electrical and Information Engineering
+                                <i class="fa-solid fa-arrow-right anchor-icon"></i>
+                            </h3>
+                        </a>
+                        <p>University of the Witwatersrand, Johannesburg, South Africa</p>
+                    </div>
+                </div>
+                <div class="education-card">
+                    <p class="tenure">2019-2021</p>
+                    <div class="card-column">
+                        <a target="_blank" class="card-header-link" href="https://www.wits.ac.za/course-finder/undergraduate/ebe/biomedical-engineering/">
+                            <h3 class="anchor-text card-header">Bachelor of Engineering Science in Biomedical Engineering
+                                <i class="fa-solid fa-arrow-right anchor-icon"></i>
+                            </h3>
+                        </a>
+                        <p>University of the Witwatersrand, Johannesburg, South Africa</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="projects">
+            <div class="sticky-header">
+                <h2 class="lightText">Projects</h2>
+            </div>
+            <div class="projects-contents">
+                <div class="project-card">
+                    <div class="project-image-container">
+                        <img alt="masters_thumbnail" src="/public/sarao.png"/>
+                    </div>
+                    <div class="card-column">
+                        
+                        <a target="_blank" class="card-header-link">
+                            <h3 class="anchor-text card-header">Machine Learning–Based Identification   Pipeline for Galaxy Populations and Outliers in the MIGHTEE–COSMOS Radio–Infrared Survey</h3>
+                        </a>
+                        <p>My MSc Research Project includes the development of a machine learning pipeline for galaxy classification and anomaly 
+                            detection using MIGHTEE (MeerKAT) and COSMOS survey data; work includes large-scale FITS data engineering, supervised 
+                            classification (AGN vs star-forming galaxies), representation learning (autoencoders/UMAP), clustering (HDBSCAN/GMM), 
+                            anomaly detection (Isolation Forest/LOF), and implementation in Python (NumPy, pandas, scikit-learn, PyTorch, Astropy).</p>
+                        <div class="tag-container">
+                            <div class="tag">
+                                <p>Anaconda</p>
+                            </div>
+                            <div class="tag">
+                                <p>Machine Learning</p>
+                            </div>
+                            <div class="tag">
+                                <p>Python</p>
+                            </div>
+                            <div class="tag">
+                                <p>MIGHTEE</p>
+                            </div>
+                            <div class="tag">
+                                <p>COSMOS</p>
+                            </div>
+                            <div class="tag">
+                                <p>SARAO</p>
+                            </div>
+                            <div class="tag">
+                                <p>Radio Interferometry</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image-container">
+                        <img alt="cyber_thumbnail" src="/public/Flow.png"/>
+                    </div>
+                    <div class="card-column">
+                        <a target="_blank" class="card-header-link">
+                            <h3 class="anchor-text card-header">Financial institution cybersecurity AI system development</h3>
+                        </a>
+                        <p>In 2024, I designed a system which uses Artificial Intelligence (AI) to detect, process, mitigate and respond to an exploitation 
+                            attempt and any cyberattack attempt, of activating malware, within a financial institution’s system. This design is being further 
+                            developed into an ongoing risk resolution system within the bank. </p>
+                        <a target="_blank" class="anchor-text project-stat-image" href="/public/Flow.png">
+                            <i class="fa-solid fa-star"></i>
+                            <p>View designed high-level flow diagram here</p></a>
+                        <div class="tag-container">
+                            <div class="tag">
+                                <p>Artifical Intelligence</p>
+                            </div>
+                            <div class="tag">
+                                <p>Cybersecurity</p>
+                            </div>
+                            <div class="tag">
+                                <p>Pipeline</p>
+                            </div>
+                            <div class="tag">
+                                <p>Design</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image-container">
+                        <img alt="shoulder_thumbnail" src="/public/shoulder_device.png"/>
+                    </div>
+                    <div class="card-column">
+                        <a target="_blank" class="card-header-link">
+                            <h3 class="anchor-text card-header">Investigation of Movement and Force produced about the shoulder joint</h3>
+                        </a>
+                        <p>In 2023, I created a non-invasive system that calculates the degree of movement and forces developed around the shoulder joint 
+                            during a wide range of shoulder movements. This system logged, processed and displayed the obtained data on a cell phone 
+                            application, in real-time. Due to the complex muscular structure surrounding the shoulder joint, this is an extremely sought after 
+                            system in the physiotherapy and medical rehabilitation field as shoulder injuries are common, difficult to treat and even more 
+                            difficult to deduce whether or not the injury is improving.</p>
+                        <a target="_blank" class="anchor-text project-stat-image" href="/public/Shoulder_movement_report.pdf">
+                            <i class="fa-regular fa-newspaper"></i>
+                            <p>View detailed final submitted report</p></a>
+                        <a target="_blank" class="anchor-text project-stat-image" href="/public/Investigation_video.mp4">
+                            <i class="fa-solid fa-video"></i>
+                            <p>Click here to see the device and app working in real-time</p></a>
+                        <a target="_blank" class="anchor-text project-stat-image" href="/public/shoulder_device.png">
+                            <i class="fa-solid fa-microchip"></i>
+                            <p>View the device that was built</p></a>
+                        <div class="tag-container">
+                            <div class="tag">
+                                <p>Arduino</p>
+                            </div>
+                            <div class="tag">
+                                <p>Biomedical Engineering</p>
+                            </div>
+                            <div class="tag">
+                                <p>Electrical engineering</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+    </main>
+
+    <footer>
+        <p>
+            Coded in <a href="https://code.visualstudio.com/" target="_blank" class="anchor-text">Visual Studio Code</a>
+            by yours truly. <br />Built with HTML & CSS, and
+            deployed with <a href="https://www.netlify.com" target="_blank" class="anchor-text">Netlify</a>. <br />All
+            Text is
+            set in the <a href="https://rsms.me/inter/" target="_blank" class="anchor-text">Inter</a> typeface.
+        </p>
+        <a href="#top-of-page" class="scroll-to-top">
+            <i class="fa-brands fa-space-awesome"></i></a>    
+    </footer>
+</body>
+</html>
