@@ -19,6 +19,8 @@
 
 </head>
 <body id="top-of-page">
+    <div id="cursor-dot"></div>
+    <div id="cursor-ring"></div>
     <div id="intro-overlay">
         <canvas id="intro-stars"></canvas>
         <div id="intro-name">Maria Daras</div>
@@ -616,48 +618,61 @@
         document.addEventListener('introComplete', revealHeaderSubs);
         setTimeout(revealHeaderSubs, 6000); // safety fallback if intro is skipped
 
-        // ── Custom cursor (desktop only) ──────────────────────────
-        const dot  = document.getElementById('cursor-dot');
-        const ring = document.getElementById('cursor-ring');
+        // ── Comet cursor (desktop only) ───────────────────────────
+        const cometHead = document.getElementById('cursor-dot');
 
-        if (dot && ring && window.matchMedia('(pointer: fine)').matches) {
-            let mx = -200, my = -200, rx = -200, ry = -200;
+        if (cometHead && window.matchMedia('(pointer: fine)').matches) {
+            const TRAIL_COUNT = 14;
+            const LERP        = 0.38;
+
+            // pos[0] = exact mouse, pos[1..N] = trailing chain
+            const pos = Array.from({ length: TRAIL_COUNT + 1 }, () => ({ x: -400, y: -400 }));
+
+            const trailEls = Array.from({ length: TRAIL_COUNT }, () => {
+                const el = document.createElement('div');
+                el.className = 'comet-trail';
+                document.body.appendChild(el);
+                return el;
+            });
+
+            let cometVisible = false;
 
             document.addEventListener('mousemove', (e) => {
-                mx = e.clientX;
-                my = e.clientY;
-                dot.style.left = mx + 'px';
-                dot.style.top  = my + 'px';
+                pos[0].x = e.clientX;
+                pos[0].y = e.clientY;
             }, { passive: true });
 
-            (function lerpRing() {
-                rx += (mx - rx) * 0.12;
-                ry += (my - ry) * 0.12;
-                ring.style.left = rx + 'px';
-                ring.style.top  = ry + 'px';
-                requestAnimationFrame(lerpRing);
+            (function animateComet() {
+                for (let i = 1; i <= TRAIL_COUNT; i++) {
+                    pos[i].x += (pos[i - 1].x - pos[i].x) * LERP;
+                    pos[i].y += (pos[i - 1].y - pos[i].y) * LERP;
+                }
+                if (cometVisible) {
+                    cometHead.style.left = pos[0].x + 'px';
+                    cometHead.style.top  = pos[0].y + 'px';
+                    trailEls.forEach((el, i) => {
+                        const t    = (i + 1) / TRAIL_COUNT;
+                        const size = Math.max(1, 6 * (1 - t * 0.85));
+                        el.style.left    = pos[i + 1].x + 'px';
+                        el.style.top     = pos[i + 1].y + 'px';
+                        el.style.width   = size + 'px';
+                        el.style.height  = size + 'px';
+                        el.style.opacity = (1 - t) * 0.72;
+                    });
+                }
+                requestAnimationFrame(animateComet);
             })();
 
             function showCursor() {
+                cometVisible = true;
                 document.body.classList.add('cursor-ready');
-                dot.classList.add('visible');
-                ring.classList.add('visible');
+                cometHead.classList.add('visible');
             }
             document.addEventListener('introComplete', showCursor);
-            setTimeout(showCursor, 7000); // safety fallback
-
-            const hoverEls = document.querySelectorAll(
-                'a, .project-card, .experience-card, .education-card, .tag'
-            );
-            hoverEls.forEach(el => {
-                el.addEventListener('mouseenter', () => ring.classList.add('expand'));
-                el.addEventListener('mouseleave', () => ring.classList.remove('expand'));
-            });
+            setTimeout(showCursor, 7000);
         }
 
     })();
     </script>
-    <div id="cursor-dot"></div>
-    <div id="cursor-ring"></div>
 </body>
 </html>

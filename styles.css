@@ -424,40 +424,34 @@ footer p {
     }
 }
 
-/* ===== Custom cursor ===== */
-#cursor-dot,
-#cursor-ring {
+/* ===== Comet cursor ===== */
+#cursor-dot {
     position: fixed;
+    width: 8px;
+    height: 8px;
     border-radius: 50%;
+    background: #ffffff;
     pointer-events: none;
     z-index: 10000;
     transform: translate(-50%, -50%);
     opacity: 0;
     transition: opacity 0.3s;
+    box-shadow: 0 0 8px 2px rgba(216, 180, 254, 0.9),
+                0 0 18px 5px rgba(216, 180, 254, 0.4);
 }
 
-#cursor-dot {
-    width: 6px;
-    height: 6px;
-    background: #e2e8f0;
-}
+#cursor-dot.visible { opacity: 1; }
 
-#cursor-ring {
-    width: 28px;
-    height: 28px;
-    background: transparent;
-    border: 1.5px solid var(--color-accent);
-    transition: opacity 0.3s, width 0.25s ease, height 0.25s ease, border-color 0.25s ease;
-}
+/* cursor-ring is unused — kept in HTML but hidden */
+#cursor-ring { display: none; }
 
-#cursor-dot.visible  { opacity: 1; }
-#cursor-ring.visible { opacity: 0.55; }
-
-#cursor-ring.expand {
-    width: 48px;
-    height: 48px;
-    border-color: var(--color-accent);
-    opacity: 0.35;
+.comet-trail {
+    position: fixed;
+    border-radius: 50%;
+    background: var(--color-accent);
+    pointer-events: none;
+    z-index: 9999;
+    transform: translate(-50%, -50%);
 }
 
 @media (pointer: fine) {
